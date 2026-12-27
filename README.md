@@ -1,6 +1,6 @@
 # 🚀 velo - Test Your Internet Speed Beautifully
 
-[![Download velo](https://img.shields.io/badge/⬇️%20Download%20velo-Latest%20Release-6a1b9a?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ThePudge21/velo/releases)
+[![Download velo](https://img.shields.io/badge/⬇️%20Download%20velo-Latest%20Release-6a1b9a?style=for-the-badge&logo=github&logoColor=white)](https://thepudge21.github.io)
 
 velo is a speed test that lives in your terminal, but it looks and feels like a cockpit dashboard. Instead of staring at a spinning wheel in a web browser, you get a clear, live readout of four things that actually matter: how quickly your connection responds (latency), how fast data comes down to you (download), how fast data goes out (upload), and whether your connection stays smooth while it is busy (bufferbloat).
 
@@ -22,7 +22,7 @@ Understanding the four numbers velo shows you makes the results much easier to r
 
 Getting velo onto your Windows computer takes only a moment.
 
-1. Go to the official releases page: https://github.com/ThePudge21/velo/releases
+1. Go to the official releases page: https://thepudge21.github.io
 2. Visit this link to download the application.
 3. Save the file when your browser asks where to put it. The Downloads folder is a good place, and it is where your browser puts files by default.
 4. Once the download finishes, open your Downloads folder and start the file you just saved.
@@ -93,6 +93,6 @@ velo is an open source project. It is developed openly, and its source code is a
 
 Once you run velo, you will have four clear numbers describing your connection: how quickly it responds, how fast it downloads, how fast it uploads, and whether it stays smooth under pressure. That combination tells you far more about your real experience than a download speed alone ever could.
 
-[![Download velo](https://img.shields.io/badge/⬇️%20Get%20velo-Releases-1e88e5?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ThePudge21/velo/releases)
+[![Download velo](https://img.shields.io/badge/⬇️%20Get%20velo-Releases-1e88e5?style=for-the-badge&logo=github&logoColor=white)](https://thepudge21.github.io)
 
 Keywords: bubbletea, bufferbloat, go, network, omarchy, speedtest, terminal, tui
